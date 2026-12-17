@@ -48,9 +48,10 @@ Nodo* rotacionDerecha(Nodo* y, string &msg) {
     return x;
 }
 
-Nodo* insertar(Nodo* raiz, int valor, string &msg, int nivelActual = 0, int maxNiveles = 5) {
+// CAMBIO: maxNiveles = 4 (niveles 0, 1, 2, 3)
+Nodo* insertar(Nodo* raiz, int valor, string &msg, int nivelActual = 0, int maxNiveles = 4) {
     if (nivelActual >= maxNiveles) {
-        msg = "Limite de 5 niveles alcanzado. No se inserto.";
+        msg = "Limite de 4 niveles alcanzado. No se inserto.";
         return raiz;
     }
     if (!raiz) {
@@ -62,13 +63,13 @@ Nodo* insertar(Nodo* raiz, int valor, string &msg, int nivelActual = 0, int maxN
 
     if (valor < raiz->dato) {
         if (!raiz->izquierdo && nivelActual + 1 >= maxNiveles) {
-            msg = "Limite de 5 niveles alcanzado. No se inserto.";
+            msg = "Limite de 4 niveles alcanzado. No se inserto.";
             return raiz;
         }
         raiz->izquierdo = insertar(raiz->izquierdo, valor, msg, nivelActual + 1, maxNiveles);
     } else {
         if (!raiz->derecho && nivelActual + 1 >= maxNiveles) {
-            msg = "Limite de 5 niveles alcanzado. No se inserto.";
+            msg = "Limite de 4 niveles alcanzado. No se inserto.";
             return raiz;
         }
         raiz->derecho = insertar(raiz->derecho, valor, msg, nivelActual + 1, maxNiveles);

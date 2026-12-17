@@ -438,3 +438,24 @@
 	<stack>
 	<string>
 
+1797529950 source:c:\users\laptop\documents\3-semestre\estructura de datos\pruebaarboles\arbolavlgui\main.cpp
+	<iostream>
+	"gui.h"
+
+1797533330 c:\users\laptop\documents\3-semestre\estructura de datos\pruebaarboles\arbolavlgui\gui.h
+	<SFML/Graphics.hpp>
+	<sstream>
+	<map>
+	<cmath>
+	<algorithm>
+	<vector>
+	<string>
+	"funciones.h"
+
+1797538117 c:\users\laptop\documents\3-semestre\estructura de datos\pruebaarboles\arbolavlgui\funciones.h
+	<iostream>
+	<vector>
+	<queue>
+	<stack>
+	<string>
+
